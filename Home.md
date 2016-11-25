@@ -1,7 +1,7 @@
 # 带进度条的文件上传
 
 ## 进度条实体
-`
+```
 /**
  * 进度条
  * 
@@ -43,10 +43,10 @@ public class Progress {
 	}
 
 }
-`
+```
 
 ## 文件上传的listener
-`
+```
 
 import javax.servlet.http.HttpSession;
 
@@ -75,10 +75,10 @@ public class FileUploadProgressListener implements ProgressListener {
 	}
 
 }
-`
+```
 ## 自定义的CustomMultipartResolver.java
 
-`
+```
 
 import java.util.List;
 
@@ -123,10 +123,10 @@ public class CustomMultipartResolver extends CommonsMultipartResolver {
 
 }
 
-`
+```
 ## spring-mvc.xml的配置
-`
+```
 <!-- 带进度条的文件上传 -->
 <bean id="multipartResolver" class="com.jrbac.spring.CustomMultipartResolver"/>
-`
+```
 
